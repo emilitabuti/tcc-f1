@@ -1,0 +1,9 @@
+# Ambiente virtual
+.venv/
+
+# Cache e checkpoint da extração (FastF1)
+dados/cache/
+dados/fastf1_checkpoint.json
+
+# Editor
+.vscode/

@@ -1,0 +1,4 @@
+# Dependências do script src/extracao_base.py (versões declaradas no projeto).
+pandas==2.1.4
+fastf1==3.4.0
+requests==2.31.0
