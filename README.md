@@ -14,7 +14,7 @@ O experimento completo está em [`notebooks/F1Experimentos.ipynb`](notebooks/F1E
 
 1. Abra o notebook no Colab pelo link acima.
 2. Use *Ambiente de execução > Executar tudo*. As duas primeiras células instalam o Optuna e clonam este repositório, que traz os dados na pasta `dados/`.
-3. A execução completa leva cerca de 17 minutos no Colab com 2 núcleos de CPU.
+3. A execução completa leva 15 a 20 minutos no Colab com 2 núcleos de CPU.
 
 As versões das bibliotecas da execução registrada estão em [`notebooks/requirements-colab.txt`](notebooks/requirements-colab.txt).
 
